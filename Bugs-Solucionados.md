@@ -5,6 +5,9 @@ Iniciamos con las pruebas de scrapeo,  tuvimos problemas con la instalación de 
 
 ![Errores con Request en VSCode](https://user-images.githubusercontent.com/106209542/202353432-4e49a0c3-e080-4623-bb8d-350bd6c97b76.jpeg)
 
+
+**Instalación desde consola para Windows 10**
+
 ![Install BeautifulSoup](https://user-images.githubusercontent.com/106209542/202355588-1b7b11da-e2a7-4e63-b180-7a37c1015d6c.png)
 
 ![Install Requests](https://user-images.githubusercontent.com/106209542/202355615-03e967a6-1e78-4878-bda5-2d670b3978e6.png)
