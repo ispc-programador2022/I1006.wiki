@@ -24,7 +24,7 @@ https://colab.research.google.com/drive/1J1ltCqOwRcVdCx_x5_eOPc4LHvJUOGWy?authus
 
 Nos percatamos que era una página de España y preferimos optar por una de eventos gratuitos en Córdoba Argentina https://www.eventbrite.com.ar/d/argentina--c%C3%B3rdoba/free--events/ ,colab: https://colab.research.google.com/drive/1DZoKdSZF53J9sy2mljONbDWvOILVgjEW?authuser=1#scrollTo=gr1nRXTpopX_ 
 
-#Errores en contenidos
+# Errores en contenidos
 Tuvimos problemas en la eliminación de código para tener el texto completo, y también tuvimos problemas con la duplicación del código:
 
 ![Errores en textos](https://user-images.githubusercontent.com/106209542/202355413-e5263834-06b4-4fcb-9d00-b58f16c5810d.png)
